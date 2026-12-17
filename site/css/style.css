@@ -338,7 +338,17 @@ body.menu-open .float-btns,body.menu-open .acc-widget{display:none}
 .consent-btn:hover,.consent-btn:focus-visible{background:rgba(255,255,255,.12)}
 body.consent-open .float-btns{bottom:calc(var(--consent-h,0px) + 16px)}
 body.consent-open .site-footer{padding-bottom:var(--consent-h,0px)}
-@media (max-width:600px){.consent-banner{padding:14px 16px}.consent-actions{width:100%}.consent-btn{flex:1}}
+@media (max-width:600px){.consent-banner{padding:10px 14px;gap:8px 14px}.consent-banner p{font-size:.82rem;line-height:1.45}.consent-actions{width:100%;gap:10px}.consent-btn{flex:1;padding:8px 14px;font-size:.9rem;min-height:44px}.page-hero{padding:calc(22px + var(--head-h)) 0 26px}.page-hero h1{font-size:1.85rem;margin-bottom:10px}.page-hero p{font-size:1rem}}
+.inline-lead{margin-top:34px;padding:26px 24px;border-top:3px solid var(--gold)}
+.prose .inline-lead-title{font-family:var(--serif);color:var(--navy);font-size:1.45rem;margin:0 0 6px}
+.inline-lead .form-sub{margin-bottom:18px}
+.calc-next{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);color:#d6dfe9;font-size:.95rem;line-height:1.6}
+.calc-next .cta-actions{justify-content:flex-start;margin-top:12px;gap:10px}
+.calc-next .btn{padding:11px 20px;font-size:.95rem}
+.prose .calc-next a.btn{text-decoration:none}
+.prose .calc-next a.btn-gold,.prose .calc-next a.btn-gold:hover{color:var(--navy-deep)}
+.prose .calc-next a.btn-outline{color:#fff}
+@media (max-width:600px){.inline-lead{padding:22px 16px}.inline-lead .form-row{grid-template-columns:1fr;gap:0}}
 @media (max-width:480px){body.consent-open .acc-widget{bottom:calc(var(--consent-h,0px) + 16px)}}
 /* ---------- נגישות: קישורים בתוך טקסט, יעדי מגע, הפחתת תנועה ---------- */
 .prose a,.faq-body a,.form-note a,.law-table a,.c-info a,.breadcrumbs a,.disclaimer a,.consent-banner a,.side-cta p a,.page-hero p a,.section-head p a,.team-card p a,.cta-band p a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gold)}
