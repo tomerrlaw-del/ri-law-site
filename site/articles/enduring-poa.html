@@ -111,6 +111,36 @@
       <h2>לסיכום</h2>
       <p>ייפוי כוח מתמשך מאפשר לאדם בגיר וכשיר לקבוע מראש מי ינהל את ענייני הרכוש, העניינים האישיים והעניינים הרפואיים שלו אם לא יוכל לעשות זאת בעצמו, ובכך למנוע הליך מינוי אפוטרופוס בבית המשפט. המסמך נערך בפני עורך דין שהוסמך לכך ומופקד אצל האפוטרופוס הכללי, ויכול לכלול הנחיות מקדימות, אנשים מיודעים ותנאי כניסה לתוקף. ניתן לערוך אותו רק כל עוד הממנה כשיר, ולכן העיתוי חשוב.</p>
       <div class="disclaimer"><strong>הבהרה משפטית:</strong> האמור לעיל מהווה מידע כללי בלבד ואינו מהווה ייעוץ משפטי או תחליף לייעוץ משפטי פרטני הניתן בהתאם לנסיבותיו הייחודיות של כל מקרה.</div>
+
+      <div class="form-card inline-lead">
+        <h2 class="inline-lead-title">פנייה למשרד בנושא זה</h2>
+        <p class="form-sub">שם וטלפון, ונחזור אליכם בשעות הפעילות (א-ה 9:00-19:00).</p>
+        <form id="contact-form" name="contact" method="POST" action="/contact" novalidate data-netlify="true" netlify-honeypot="ri_extra" data-key="">
+          <input type="hidden" name="form-name" value="contact">
+          <input type="hidden" name="topic" value="צוואות ועיזבונות">
+          <div class="hp-field" aria-hidden="true">
+            <label for="ri_extra">נא להשאיר ריק</label>
+            <input type="text" id="ri_extra" name="ri_extra" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="fullname">שם מלא *</label>
+              <input type="text" id="fullname" name="fullname" required autocomplete="name" maxlength="80">
+            </div>
+            <div class="field">
+              <label for="phone">טלפון לחזרה *</label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" inputmode="tel" maxlength="15" dir="ltr" style="text-align:right">
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">במה מדובר, בקצרה (לא חובה)</label>
+            <textarea id="message" name="message" rows="2" maxlength="1200"></textarea>
+          </div>
+          <button type="submit" class="btn btn-navy btn-block">שליחת פנייה</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">הפרטים נשלחים ישירות למשרד ומשמשים ליצירת קשר בלבד, בהתאם ל<a href="../privacy.html">מדיניות הפרטיות</a>.</p>
+        </form>
+      </div>
     </article>
     
 <aside class="sidebar">

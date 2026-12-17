@@ -118,7 +118,7 @@
     b.setAttribute('role','region');b.setAttribute('aria-label','הסכמה לעוגיות');
     var privacy=location.pathname.indexOf('/articles/')>-1?'../privacy.html':'privacy.html';
     if(!/\.html$/.test(location.pathname)){privacy='/privacy';}
-    b.innerHTML='<p>נשמח למדוד את השימוש באתר באמצעות עוגיות של גוגל אנליטיקס, כדי לדעת אילו עמודים עוזרים לגולשים. המדידה תופעל רק אם תאשרו, ואפשר לשנות את הבחירה בכל עת. <a href="'+privacy+'">מדיניות הפרטיות</a></p>'+
+    b.innerHTML='<p>האתר מודד שימוש בעוגיות של גוגל אנליטיקס רק אם תאשרו. אפשר לשנות את הבחירה בכל עת. <a href="'+privacy+'">מדיניות הפרטיות</a></p>'+
       '<div class="consent-actions"><button type="button" class="consent-btn" data-consent="yes">אישור</button><button type="button" class="consent-btn" data-consent="no">דחייה</button></div>';
     document.body.appendChild(b);
     document.body.classList.add('consent-open');
