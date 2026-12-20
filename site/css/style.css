@@ -93,6 +93,13 @@ h1,h2,h3,h4{font-weight:400;font-synthesis:none}
 .hero h1 em{font-style:normal;color:var(--gold-2)}
 .hero p.lead{font-size:1.18rem;color:var(--on-dark);max-width:560px;line-height:1.85;margin-bottom:40px}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+/* Wide screens: the top bar, the header and the home hero run edge to edge (logo at the far
+   right, phone at the far left), and the hero fills the whole first screen. */
+@media(min-width:1025px){
+  .topbar .container,.header-inner,.hero-inner{max-width:none;padding-left:clamp(22px,3.2vw,64px);padding-right:clamp(22px,3.2vw,64px)}
+  .hero-inner{width:100%}
+  .hero{min-height:100vh}
+}
 
 /* ---------- Buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:2px;font-weight:500;font-size:1rem;cursor:pointer;border:none;box-shadow:none;transition:background .22s,color .22s,border-color .22s}
