@@ -231,6 +231,8 @@ body.menu-open .float-btns,body.menu-open .acc-widget{display:none}
 .page-hero{background:var(--navy-deep);color:#fff;margin-top:calc(-1 * var(--head-h));padding:calc(52px + var(--head-h)) 0 54px;border-bottom:1px solid rgba(203,181,138,.35)}
 .page-hero h1{font-family:var(--serif);font-size:clamp(2.1rem,4vw,3rem);line-height:1.2;margin-bottom:14px}
 .page-hero p{color:var(--on-dark);max-width:680px;font-size:1.06rem}
+.page-hero .handled-by{margin-top:10px;font-size:.95rem}
+.page-hero .handled-by a{color:#cbb58a}
 .breadcrumbs{font-size:.82rem;color:var(--on-dark-3);margin-bottom:22px}
 .breadcrumbs a{color:var(--on-dark)}
 .breadcrumbs a:hover{color:var(--gold-2)}
