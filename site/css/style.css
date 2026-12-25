@@ -224,7 +224,8 @@ h1,h2,h3,h4{font-weight:400;font-synthesis:none}
 .float-btn svg{width:26px;height:26px;fill:#fff}
 .float-wa{background:var(--navy-deep);border:1px solid rgba(203,181,138,.55);box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .float-wa svg{fill:var(--gold-2)}
-.float-tel{display:none}
+.float-tel{background:var(--navy-deep);border:1px solid rgba(203,181,138,.55);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.float-tel svg{fill:var(--gold-2)}
 body.menu-open .float-btns,body.menu-open .acc-widget{display:none}
 
 /* page hero (inner pages): flat strip with a thin gold rule */
@@ -360,7 +361,7 @@ body.consent-open .site-footer{padding-bottom:var(--consent-h,0px)}
 .prose .calc-next a.btn-gold,.prose .calc-next a.btn-gold:hover{color:var(--navy-deep)}
 .prose .calc-next a.btn-outline{color:#fff}
 @media (max-width:600px){.inline-lead{padding:22px 16px}.inline-lead .form-row{grid-template-columns:1fr;gap:0}}
-@media (max-width:480px){body.consent-open .acc-widget{bottom:calc(var(--consent-h,0px) + 16px)}}
+body.consent-open .acc-widget{bottom:calc(var(--consent-h,0px) + 16px)}
 /* ---------- נגישות: קישורים בתוך טקסט, יעדי מגע, הפחתת תנועה ---------- */
 .prose a,.faq-body a,.form-note a,.law-table a,.c-info a,.breadcrumbs a,.disclaimer a,.consent-banner a,.side-cta p a,.page-hero p a,.section-head p a,.team-card p a,.cta-band p a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--gold)}
 .prose a:hover,.breadcrumbs a:hover{text-decoration-thickness:2px}
@@ -381,3 +382,7 @@ a[href^="tel:"],.law-table td,.law-table th,.a-meta,.a-meta-line{font-variant-nu
   .link-list li{padding:0}
 }
 .nav-toggle{min-width:44px;min-height:44px;padding:8px 9px}
+
+.note-box{background:var(--bg-alt);border-right:3px solid var(--gold);padding:12px 16px;margin:0 0 22px;font-size:.97rem}
+.more-areas{margin-top:26px;text-align:center;color:var(--muted)}
+.more-areas a{color:var(--gold-text,#806636);text-decoration:underline}
