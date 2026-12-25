@@ -12,8 +12,8 @@
   "date": "2026-11-01"
  },
  "administrative": {
-  "hash": "4bd598ce8efb",
-  "date": "2026-10-15"
+  "hash": "16dd07818ab8",
+  "date": "2026-12-25"
  },
  "ariel-samaria": {
   "hash": "83695640354e",
@@ -24,43 +24,43 @@
   "date": "2026-12-20"
  },
  "contact": {
-  "hash": "da69fd8a877a",
-  "date": "2026-10-15"
+  "hash": "1f73b5140d33",
+  "date": "2026-12-25"
  },
  "contractor-licensing": {
-  "hash": "2cf1e7b1ae6e",
-  "date": "2026-10-15"
+  "hash": "15a4f1fc0b17",
+  "date": "2026-12-25"
  },
  "corporate-law": {
-  "hash": "f6247f3765f5",
-  "date": "2026-11-01"
+  "hash": "3cea3055899c",
+  "date": "2026-12-25"
  },
  "debt-collection": {
-  "hash": "49afedf00d15",
-  "date": "2026-12-20"
+  "hash": "131561cbd004",
+  "date": "2026-12-25"
  },
  "defamation": {
-  "hash": "a28a0cf6250a",
-  "date": "2026-10-15"
+  "hash": "d101b3454e5d",
+  "date": "2026-12-25"
  },
  "idf-benefits-calculator": {
-  "hash": "2a767b8496c7",
-  "date": "2026-12-17"
+  "hash": "0c0e9329be23",
+  "date": "2026-12-25"
  },
  "idf-disabled": {
-  "hash": "82c993e953e7",
-  "date": "2026-12-17"
+  "hash": "fe6924e4e69e",
+  "date": "2026-12-25"
  },
  "index": {
-  "hash": "dd81f4ee50f7",
-  "date": "2026-11-01"
+  "hash": "e53571a83b67",
+  "date": "2026-12-25"
  },
  "labor-law": {
-  "hash": "862b20b9be07",
-  "date": "2026-11-01"
+  "hash": "fe4af1be3ced",
+  "date": "2026-12-25"
  },
  "litigation": {
-  "hash": "31085127f082",
+  "hash": "4f05c96b63c5",
   "date": "2026-12-25"
  },
  "practice-areas": {
@@ -72,19 +72,19 @@
   "date": "2026-11-01"
  },
  "real-estate": {
-  "hash": "33a5bf9650c4",
-  "date": "2026-10-15"
+  "hash": "ceb3146cceeb",
+  "date": "2026-12-25"
  },
  "team": {
-  "hash": "1a22f496500b",
-  "date": "2026-11-01"
+  "hash": "b57c7c0f76e2",
+  "date": "2026-12-25"
  },
  "terms": {
   "hash": "e57fe1ab798a",
   "date": "2026-09-10"
  },
  "wills-poa": {
-  "hash": "f9b92ced996a",
-  "date": "2026-10-15"
+  "hash": "1f52dc30cd88",
+  "date": "2026-12-25"
  }
 }
