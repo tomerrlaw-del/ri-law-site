@@ -204,9 +204,14 @@
         invalid[0].focus();
         return;
       }
-      var text='שלום, אשמח לקבוע שיחת ייעוץ.'+'\n'+'שם: '+name+'\n'+'טלפון: '+phone;
+      // Which page the inquiry came from: path only, never the query string.
+      var page=location.pathname||'/';
+      var pageField=form.querySelector('[name="page"]');
+      if(pageField){pageField.value=page;}
+      // The WhatsApp text carries name, phone, field and page. The free description stays out of it.
+      var text='שלום, אשמח לקבוע שיחה.'+'\n'+'שם: '+name+'\n'+'טלפון: '+phone;
       if(topic){text+='\n'+'תחום: '+topic;}
-      if(msg){text+='\n'+'פרטים: '+msg;}
+      text+='\n'+'עמוד באתר: '+page;
       var waUrl='https://wa.me/972545333897?text='+encodeURIComponent(text);
       function whatsappHandoff(){
         if(status){status.className='form-status ok';status.textContent='נפתח עבורכם חלון וואטסאפ להשלמת הפנייה.';}
@@ -221,7 +226,7 @@
         status.textContent='הפנייה לא נשלחה. אפשר ';
         var a=document.createElement('a');
         a.href=waUrl;a.target='_blank';a.rel='noopener';
-        a.textContent='לשלוח את אותם פרטים בוואטסאפ';
+        a.textContent='לשלוח את השם והטלפון בוואטסאפ';
         a.addEventListener('click',function(){track('whatsapp_click',{link_url:'https://wa.me/972545333897',source:'contact_form'});});
         status.appendChild(a);
         status.appendChild(document.createTextNode(', או להתקשר: '));
@@ -242,7 +247,7 @@
       if(hosted){
         var params=new URLSearchParams();
         params.append('form-name',form.getAttribute('name')||'contact');
-        params.append('fullname',name);params.append('phone',phone);params.append('topic',topic);params.append('message',msg);
+        params.append('fullname',name);params.append('phone',phone);params.append('topic',topic);params.append('message',msg);params.append('page',page);
         params.append('ri_extra',hp?hp.value:'');
         fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:params.toString()})
           .then(function(r){
