@@ -20,8 +20,8 @@
   "date": "2026-11-01"
  },
  "articles": {
-  "hash": "bf90f93bd2c3",
-  "date": "2026-12-20"
+  "hash": "556189a4e104",
+  "date": "2026-12-25"
  },
  "contact": {
   "hash": "823cf48003dc",
@@ -36,11 +36,11 @@
   "date": "2026-12-25"
  },
  "debt-collection": {
-  "hash": "d30304b0a7b4",
+  "hash": "e9135cee02de",
   "date": "2026-12-25"
  },
  "defamation": {
-  "hash": "0d5de75459a0",
+  "hash": "204970212ddc",
   "date": "2026-12-25"
  },
  "idf-benefits-calculator": {
@@ -56,11 +56,11 @@
   "date": "2026-12-25"
  },
  "labor-law": {
-  "hash": "1b8a2059553c",
+  "hash": "e22335dac98e",
   "date": "2026-12-25"
  },
  "litigation": {
-  "hash": "516991c1a10f",
+  "hash": "335404f8ee90",
   "date": "2026-12-25"
  },
  "practice-areas": {
@@ -68,7 +68,7 @@
   "date": "2026-11-01"
  },
  "privacy": {
-  "hash": "cb68ed839eb5",
+  "hash": "c6fdde835f51",
   "date": "2026-12-25"
  },
  "real-estate": {
@@ -80,8 +80,8 @@
   "date": "2026-12-25"
  },
  "terms": {
-  "hash": "e57fe1ab798a",
-  "date": "2026-09-10"
+  "hash": "6cf3edd149a1",
+  "date": "2026-12-25"
  },
  "wills-poa": {
   "hash": "2b24cbad2e92",
