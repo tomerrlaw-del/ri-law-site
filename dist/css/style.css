@@ -282,6 +282,8 @@ body.menu-open .float-btns,body.menu-open .acc-widget{display:none}
 /* reveal animation: fade only (hidden only when js is available) */
 .js .reveal{opacity:0;transition:opacity .5s ease}
 .js .reveal.visible{opacity:1}
+/* long article bodies are never hidden */
+.js .prose.reveal{opacity:1;transition:none}
 @media (prefers-reduced-motion:reduce){
   .js .reveal{opacity:1;transition:none}
   html{scroll-behavior:auto}
