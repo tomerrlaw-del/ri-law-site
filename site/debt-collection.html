@@ -80,7 +80,7 @@
   <div class="container">
     <nav class="breadcrumbs" aria-label="פירורי לחם"><a href="./index.html">ראשי</a> <span>/</span> <a href="practice-areas.html">תחומי עיסוק</a> <span>/</span> גבייה והוצאה לפועל</nav>
     <h1>גביית חובות והוצאה לפועל</h1>
-    <p>המשרד מייצג את שני הצדדים להליך: ניהול הליכי גבייה עבור זוכים, וייצוג חייבים בהתנגדויות ובהסדרי חוב.</p>
+    <p>המשרד מייצג זוכים בהליכי גבייה, ובתיקים אחרים מייצג חייבים בהתנגדויות ובהסדרי חוב.</p>
     <p class="handled-by">בתחום מטפל: <a href="team.html#tomer-rishtler">עו"ד תומר רישטלר</a>.</p>
   </div>
 </div>
@@ -104,8 +104,40 @@
 <li><strong>הליכי חדלות פירעון:</strong> ליווי לקראת צו פתיחת הליכים ושיקום כלכלי מלא.</li>
 </ul>
 <h3>דרך העבודה</h3>
-<p>גבייה מתחילה בקריאה של מצב החייב ובבחירת ההליך שיביא לתשלום בפועל, ולא רק להפעלת לחץ. חייב שמיוצג כראוי יכול להגיע להסדר שניתן לעמוד בו. ייצוג שני הצדדים מאפשר למשרד להעריך מראש כיצד יגיב הצד שכנגד.</p>
-<div class="disclaimer"><strong>הבהרה משפטית:</strong> האמור לעיל מהווה מידע כללי בלבד ואינו מהווה ייעוץ משפטי או תחליף לייעוץ משפטי פרטני הניתן בהתאם לנסיבותיו הייחודיות של כל מקרה.</div></article>
+<p>גבייה מתחילה בקריאה של מצב החייב ובבחירת ההליך שיביא לתשלום בפועל, ולא רק להפעלת לחץ. חייב שמיוצג כראוי יכול להגיע להסדר שניתן לעמוד בו. הניסיון משני צידי ההליך, בתיקים נפרדים, עוזר להעריך מראש כיצד יגיב הצד שכנגד.</p>
+<div class="disclaimer"><strong>הבהרה משפטית:</strong> האמור לעיל מהווה מידע כללי בלבד ואינו מהווה ייעוץ משפטי או תחליף לייעוץ משפטי פרטני הניתן בהתאם לנסיבותיו הייחודיות של כל מקרה.</div>
+
+      <div class="form-card inline-lead">
+        <h2 class="inline-lead-title">פנייה למשרד בנושא זה</h2>
+        <p class="form-sub">שם וטלפון, ונחזור אליכם בשעות הפעילות (א-ה 9:00-19:00).</p>
+        <form id="contact-form" name="contact" method="POST" action="/contact" novalidate data-netlify="true" netlify-honeypot="ri_extra" data-key="">
+          <input type="hidden" name="form-name" value="contact">
+    <input type="hidden" name="page" value="">
+          <input type="hidden" name="topic" value="גבייה והוצאה לפועל">
+          <div class="hp-field" aria-hidden="true">
+            <label for="ri_extra">נא להשאיר ריק</label>
+            <input type="text" id="ri_extra" name="ri_extra" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="fullname">שם מלא *</label>
+              <input type="text" id="fullname" name="fullname" required autocomplete="name" maxlength="80">
+            </div>
+            <div class="field">
+              <label for="phone">טלפון לחזרה *</label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" inputmode="tel" maxlength="15" dir="ltr" style="text-align:right">
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">במה מדובר, בקצרה (לא חובה)</label>
+            <textarea id="message" name="message" rows="2" maxlength="1200"></textarea>
+          </div>
+          <button type="submit" class="btn btn-navy btn-block">שליחת פנייה</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">שם וטלפון מספיקים. אין צורך לפרט, ונא לא לכלול מידע רפואי. הפרטים נשלחים ישירות למשרד ומשמשים ליצירת קשר בלבד, בהתאם ל<a href="privacy.html">מדיניות הפרטיות</a>.</p>
+        </form>
+      </div>
+    </article>
     
 <aside class="sidebar">
   <div class="side-card side-cta">

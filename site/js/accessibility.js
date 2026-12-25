@@ -37,7 +37,7 @@
   'html.acc-cursor,html.acc-cursor *{cursor:'+CURSOR_SVG+' !important}',
   'html.acc-focus a:focus,html.acc-focus button:focus,html.acc-focus input:focus,html.acc-focus select:focus,html.acc-focus textarea:focus,html.acc-focus summary:focus{outline:4px solid #d32f2f !important;outline-offset:3px !important}',
   /* widget */
-  '.acc-widget{position:fixed;top:calc(50% - 26px);right:0;z-index:99999;font-family:Arial,Helvetica,sans-serif}',
+  '.acc-widget{position:fixed;top:auto;bottom:24px;right:0;z-index:99999;font-family:Arial,Helvetica,sans-serif}',
   '.acc-btn{width:52px;height:52px;border:none;border-radius:12px 0 0 12px;background:#16181d;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,.3)}',
   '.acc-btn:hover{background:#22262e}',
   '.acc-btn:focus{outline:3px solid #cbb58a;outline-offset:2px}',
