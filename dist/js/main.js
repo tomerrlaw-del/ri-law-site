@@ -67,7 +67,7 @@
       entries.forEach(function(e){
         if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}
       });
-    },{threshold:0.12});
+    },{threshold:0});
     document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
   }else{
     document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible');});
@@ -214,6 +214,22 @@
         window.open(waUrl,'_blank','noopener');
         form.reset();
       }
+      // Delivery failed: say so, keep what was typed, and offer WhatsApp or a call.
+      function sendFailed(){
+        if(!status){whatsappHandoff();return;}
+        status.className='form-status err';
+        status.textContent='הפנייה לא נשלחה. אפשר ';
+        var a=document.createElement('a');
+        a.href=waUrl;a.target='_blank';a.rel='noopener';
+        a.textContent='לשלוח את אותם פרטים בוואטסאפ';
+        a.addEventListener('click',function(){track('whatsapp_click',{link_url:'https://wa.me/972545333897',source:'contact_form'});});
+        status.appendChild(a);
+        status.appendChild(document.createTextNode(', או להתקשר: '));
+        var t=document.createElement('a');
+        t.href='tel:054-5333897';t.textContent='054-5333897';
+        status.appendChild(t);
+        status.appendChild(document.createTextNode('.'));
+      }
       // Email delivery: the hosting platform's form service (form marked data-netlify), or the form relay (data-key).
       // Without either, or on any failure: WhatsApp handoff.
       var key=form.getAttribute('data-key')||'';
@@ -235,8 +251,8 @@
               if(status){status.className='form-status ok';status.textContent='הפנייה נשלחה למשרד. נחזור אליכם בשעות הפעילות.';}
               track('form_submit',{form_name:'contact'});
               form.reset();
-            }else{whatsappHandoff();}
-          }).catch(function(){if(btn){btn.disabled=false;}whatsappHandoff();});
+            }else{sendFailed();}
+          }).catch(function(){if(btn){btn.disabled=false;}sendFailed();});
         return;
       }
       fetch('https://api.web3forms.com/submit',{
@@ -256,11 +272,11 @@
               track('form_submit',{form_name:'contact'});
           form.reset();
         }else{
-          whatsappHandoff();
+          sendFailed();
         }
       }).catch(function(){
         if(btn){btn.disabled=false;}
-        whatsappHandoff();
+        sendFailed();
       });
     });
   }

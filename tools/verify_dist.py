@@ -54,6 +54,13 @@ with sync_playwright() as p:
                 for l in res['links']:
                     if l.startswith('/'): all_links.add(l.split('#')[0])
         ctx.close()
+    # small phone: scroll every page to the end and make sure nothing stays hidden
+    ctx = b.new_context(viewport={'width': 360, 'height': 640}); pg = ctx.new_page()
+    for page in pages:
+        pg.goto(f'http://127.0.0.1:{PORT}{page}'); pg.wait_for_timeout(100)
+        hidden = pg.evaluate("""async()=>{const se=document.scrollingElement; for(let y=0;y<se.scrollHeight;y+=500){se.scrollTop=y; await new Promise(r=>setTimeout(r,150));} se.scrollTop=se.scrollHeight; await new Promise(r=>setTimeout(r,800)); return [...document.querySelectorAll('.reveal')].filter(e=>e.offsetHeight>0&&!e.classList.contains('visible')&&getComputedStyle(e).opacity!=='1').map(e=>e.className)}""")
+        if hidden: issues.append((page, 360, 'hidden-after-scroll', hidden[:3]))
+    ctx.close()
     # link check
     pg = b.new_page()
     for l in sorted(all_links):
