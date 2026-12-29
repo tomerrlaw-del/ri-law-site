@@ -116,6 +116,7 @@
 /articles/ptsd-disability-rating/ /articles/ptsd-disability-rating 301
 /articles/public-tenders/ /articles/public-tenders 301
 /articles/unlawful-dismissal/ /articles/unlawful-dismissal 301
+/articles/will-vs-enduring-poa/ /articles/will-vs-enduring-poa 301
 
 # addresses crawled under a top-level page as if it were a folder
 /about/* /:splat 301
@@ -185,3 +186,4 @@
 /articles/ptsd-disability-rating.html /articles/ptsd-disability-rating 301!
 /articles/public-tenders.html /articles/public-tenders 301!
 /articles/unlawful-dismissal.html /articles/unlawful-dismissal 301!
+/articles/will-vs-enduring-poa.html /articles/will-vs-enduring-poa 301!
