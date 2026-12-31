@@ -108,14 +108,17 @@
 /articles/idf-ptsd/ /articles/idf-ptsd 301
 /articles/idf-recognition-reform/ /articles/idf-recognition-reform 301
 /articles/idf-temporary-disability/ /articles/idf-temporary-disability 301
+/articles/inheritance-order-vs-probate/ /articles/inheritance-order-vs-probate 301
 /articles/limitation-periods/ /articles/limitation-periods 301
 /articles/minority-oppression/ /articles/minority-oppression 301
+/articles/mutual-wills/ /articles/mutual-wills 301
 /articles/partnership-dispute/ /articles/partnership-dispute 301
 /articles/ptsd-after-physical-injury/ /articles/ptsd-after-physical-injury 301
 /articles/ptsd-diagnosis/ /articles/ptsd-diagnosis 301
 /articles/ptsd-disability-rating/ /articles/ptsd-disability-rating 301
 /articles/public-tenders/ /articles/public-tenders 301
 /articles/unlawful-dismissal/ /articles/unlawful-dismissal 301
+/articles/will-objection/ /articles/will-objection 301
 /articles/will-vs-enduring-poa/ /articles/will-vs-enduring-poa 301
 
 # addresses crawled under a top-level page as if it were a folder
@@ -178,12 +181,15 @@
 /articles/idf-ptsd.html /articles/idf-ptsd 301!
 /articles/idf-recognition-reform.html /articles/idf-recognition-reform 301!
 /articles/idf-temporary-disability.html /articles/idf-temporary-disability 301!
+/articles/inheritance-order-vs-probate.html /articles/inheritance-order-vs-probate 301!
 /articles/limitation-periods.html /articles/limitation-periods 301!
 /articles/minority-oppression.html /articles/minority-oppression 301!
+/articles/mutual-wills.html /articles/mutual-wills 301!
 /articles/partnership-dispute.html /articles/partnership-dispute 301!
 /articles/ptsd-after-physical-injury.html /articles/ptsd-after-physical-injury 301!
 /articles/ptsd-diagnosis.html /articles/ptsd-diagnosis 301!
 /articles/ptsd-disability-rating.html /articles/ptsd-disability-rating 301!
 /articles/public-tenders.html /articles/public-tenders 301!
 /articles/unlawful-dismissal.html /articles/unlawful-dismissal 301!
+/articles/will-objection.html /articles/will-objection 301!
 /articles/will-vs-enduring-poa.html /articles/will-vs-enduring-poa 301!
